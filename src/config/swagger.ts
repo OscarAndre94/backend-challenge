@@ -15,6 +15,10 @@ const options: swaggerJsdoc.Options = {
             {
                 url: 'http://localhost:3000',
                 description: 'Development server'
+            },
+            {
+                url: 'https://backend-challenge-gl6o.onrender.com',
+                description: 'Production server'
             }
         ]
     },
